@@ -15,7 +15,8 @@ jobs:
         with:
           gradle-version: 9.8.0
       - run: gradle build
+        working-directory: 폴더이름
       - uses: actions/upload-artifact@v4
         with:
           name: discmod-jar
-          path: build/libs/discmod-1.0.0.jar
+          path: 폴더이름/build/libs/discmod-1.0.0.jar
